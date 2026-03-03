@@ -1,0 +1,38 @@
+body{
+background: linear-gradient(to right, #dfe9f3, #ffffff);
+text-align:center;
+font-family: Arial;
+}
+
+
+
+img{
+vertical-align: middle;
+}
+
+
+
+#forest{
+width:50%;
+border-radius:15px;
+box-shadow: 0px 4px 15px gray; 
+margin:20px;
+}
+
+
+
+img[onclick]{
+width:70px;
+cursor:pointer;
+transition:0.3s;
+}
+
+
+img[onclick]:hover{
+transform:scale(1.1);
+}
+
+h1{
+color:#073945;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
